@@ -1,0 +1,7 @@
+platform,what_is_free,hard_limit,reset,card_needed,idle_or_expiry,catch,source_doc,last_verified
+Kaggle,GPU notebooks,30 hours per week (docs: or sometimes higher depending on demand),Weekly,No,Interactive session keeps consuming quota until a 60-minute idle timeout,A weekly quota is not a monthly one,kaggle.com/docs GPU usage guide,2026-12-03
+ModelScope Notebook,100 GPU hours + unmetered CPU,100 hours one-off per new account,None,No (Alibaba Cloud account link required),One-off allowance ends when used up,University email can request more; AMD 192GB claims unconfirmed,modelscope.cn Notebook docs,2026-12-04
+Google Colab (free),GPU notebooks,No published number,Not applicable,No,Sessions up to about 12 hours; idle runtimes are deleted,Free T4 16GB is community-reported not a Google commitment,Colab free-tier FAQ,2026-12-07
+Baidu PaddlePaddle AI Studio,Tesla V100 time,Earned by using the platform,Campaign-based,No,Campaign or task based,The 8 points a day figure has no dated official page,AI Studio announcement (2019 compute programme),2026-12-03
+Intel Tiber AI Cloud,Learn/prototype/test environment,Intel does not publish a core-hour number,Not published,Not published,Not published,30000 CPU core-hours ads are third-party resellers,Intel Tiber AI Cloud overview + user guide,2026-12-04
+ComfyUI Desktop (local),Local no quota,Limited by your own GPU VRAM,Not applicable,No,None,Not free cloud compute: it runs on your own hardware,ComfyUI desktop docs,2026-12-04
