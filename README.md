@@ -32,3 +32,5 @@ In 2026 the only genuinely free GPU access comes in four shapes: **a weekly rese
 Kaggle GPU usage guide · ModelScope Notebook docs · Colab free-tier FAQ · AI Studio (2019 compute programme) · Intel Tiber AI Cloud overview + user guide · ComfyUI desktop docs.
 
 Figures re-checked: 2026-12-09. Corrections are welcome via issues.
+
+Machine-readable copy: [`data/free-gpu-quotas-2026.csv`](data/free-gpu-quotas-2026.csv) — same rows, same dates.
